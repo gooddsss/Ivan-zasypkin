@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #f8bbd0 0%, #f48fb1 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 25px;
+    padding: 40px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+    border: 3px solid #fff;
+}
+
+h1 {
+    color: #c2185b;
+    margin-bottom: 30px;
+    font-size: 2em;
+    text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.8);
+}
+
+input, select {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    border: 2px solid #f48fb1;
+    border-radius: 15px;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s;
+    background: white;
+}
+
+input:focus, select:focus {
+    border-color: #c2185b;
+    transform: scale(1.02);
+    box-shadow: 0 0 15px rgba(194, 24, 91, 0.2);
+}
+
+button {
+    background: #c2185b;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 18px;
+    border-radius: 30px;
+    cursor: pointer;
+    margin: 20px 0;
+    transition: all 0.3s;
+    border: 2px solid #fff;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+button:hover {
+    background: #880e4f;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(194, 24, 91, 0.3);
+}
+
+#output {
+    margin-top: 25px;
+    padding: 25px;
+    background: #fce4ec;
+    border-radius: 20px;
+    border: 3px dashed #f48fb1;
+    font-size: 22px;
+    color: #880e4f;
+    min-height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    line-height: 1.5;
+    box-shadow: inset 0 0 20px rgba(255, 255, 255, 0.8);
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#output.show {
+    animation: appear 0.5s ease;
+}
